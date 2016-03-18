@@ -3,3 +3,4 @@
 - http://konikvranik.github.io/worksaldo/reports/tests/debug/index.html
 - http://konikvranik.github.io/worksaldo/reports/tests/release/index.html
 - http://konikvranik.github.io/worksaldo/reports/androidTests/connected/index.html
+- http://konikvranik.github.io/worksaldo/
